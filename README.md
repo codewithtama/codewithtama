@@ -1,196 +1,226 @@
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2D9CDB&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Dimas+Alfa+Pratama;Flutter+Developer;Python+Automation+Engineer;Civic+Tech+Builder" alt="Typing SVG" />
-
-<br/>
-
-**Flutter Developer · Python Automation · Civic Tech · HR Tech**
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-codewithtama-181717?style=for-the-badge&logo=github)](https://github.com/codewithtama)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dimasalfapratama-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dimasalfapratama)
-[![Blog](https://img.shields.io/badge/Blog-dimasalfapratama-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://dimasalfapratama.blogspot.com)
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=codewithtama&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewithtama&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=codewithtama&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=codewithtama&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8" alt="GitHub Trophies"/>
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=250&section=header&text=Tama&fontSize=75&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Cloud%20Native%20Engineer&descAlignY=60&descSize=20" />
 </div>
 
----
+<h1 align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=3000&pause=800&color=6366F1&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=100&lines=Hey+%F0%9F%91%8B+Welcome+to+my+Digital+Space!;I'm+a+Full+Stack+Developer+%F0%9F%9A%80;Building+Scalable+Cloud-Native+Solutions+%E2%98%81%EF%B8%8F;Kubernetes+%7C+Docker+%7C+Microservices+Expert+%F0%9F%94%A5" alt="Typing SVG" />
+  </a>
+</h1>
 
-## About
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?logo=github&label=GitHub+Followers&labelColor=282c34&color=181717&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dgithub%26queryKey%3Dcodewithtama&longCache=true&style=for-the-badge"/>
+  <img src="https://komarev.com/ghpvc/?username=codewithtama&label=Profile%20Views&color=6366f1&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Total%20Repos-20+-6366f1?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Focus-Cloud%20Native-10b981?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+</p>
 
-S-1 Sistem Informasi student at Universitas Pamulang with hands-on experience in HR tech, mobile development, and civic transparency tooling. I work as Staff Operation at Hygiene Kleen — coordinating 15+ project sites while building internal tools that actually get used.
-
-Most of what I build solves a real problem I ran into at work or saw in the public sector. I lean toward Flutter for mobile, Python for automation, and TypeScript or Laravel for web.
-
----
-
-## Projects
-
-22 public repositories, grouped by focus. Sorted by most recent activity within each group.
-
-### Mobile — Flutter & Kotlin
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**unpam_mobile**](https://github.com/codewithtama/unpam_mobile) | "Aplikasi The Pams" — mobile app for the UNPAM campus context. Actively developed. | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| [**hkjobs**](https://github.com/codewithtama/hkjobs) | Flutter app, in active development. | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| [**CekMahasiswa**](https://github.com/codewithtama/CekMahasiswa) | Student lookup app. | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| [**Kalkulator-Beton---Material**](https://github.com/codewithtama/Kalkulator-Beton---Material) | Calculator for concrete and construction-material estimates. | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| [**Material-3-Strict-UI-Kit-Flutter-Package-**](https://github.com/codewithtama/Material-3-Strict-UI-Kit-Flutter-Package-) | Flutter package: a strict Material 3 UI kit. | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| [**AirwatchID**](https://github.com/codewithtama/AirwatchID) | Flutter app for air-quality monitoring. | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| [**AbsensiApp**](https://github.com/codewithtama/AbsensiApp) | Attendance application. Employees or students record daily attendance digitally with a clean, straightforward interface. | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| [**CekBPOM**](https://github.com/codewithtama/CekBPOM) | Check BPOM (Indonesian Food and Drug Authority) registration status for food, drug, and cosmetic products. MIT licensed. | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| [**Servis_Reminder**](https://github.com/codewithtama/Servis_Reminder) | Android app that notifies users when their vehicle is due for scheduled maintenance, by mileage or time interval. | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
-
-### Web, Civic Tech & Business Systems
-
-| Project | What it is | Stack | Demo |
-|---|---|---|---|
-| [**WAwebTams**](https://github.com/codewithtama/WAwebTams) | WhatsApp Web–related JavaScript project. MIT licensed. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | — |
-| [**ERP-Padel**](https://github.com/codewithtama/ERP-Padel) | ERP system for padel venue operations. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | [![Live](https://img.shields.io/badge/Live-Demo-000000?style=flat-square&logo=vercel)](https://erp-padel-ten.vercel.app) |
-| [**KedaiUbiUngu**](https://github.com/codewithtama/KedaiUbiUngu) | Web app for Kedai Ubi Ungu. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | [![Live](https://img.shields.io/badge/Live-Demo-000000?style=flat-square&logo=vercel)](https://kedai-ubi-ungu-chi.vercel.app) |
-| [**OutsourcePRO**](https://github.com/codewithtama/OutsourcePRO) | Outsourcing and workforce management web app. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | — |
-| [**Sistem-Manajemen-BUMDes**](https://github.com/codewithtama/Sistem-Manajemen-BUMDes) | Management platform for Badan Usaha Milik Desa: financial management, business unit tracking, asset records, and audit-ready transaction history, with role-based access for admin, pengurus, and warga. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | [![Live](https://img.shields.io/badge/Live-Demo-000000?style=flat-square&logo=vercel)](https://sistem-manajemen-bum-des.vercel.app) |
-| [**E-Musyawarah-Desa**](https://github.com/codewithtama/E-Musyawarah-Desa) | Digital platform for village deliberation (musyawarah desa): structured discussion, agenda management, and decision documentation for village governance. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | [![Live](https://img.shields.io/badge/Live-Demo-000000?style=flat-square&logo=vercel)](https://e-musyawarah-desa.vercel.app) |
-
-### Security & Automation
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**Automated-Pentest-Report-Generator**](https://github.com/codewithtama/Automated-Pentest-Report-Generator) | Generates penetration-test reports automatically. | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) |
-| [**OSINT-Automation-Script**](https://github.com/codewithtama/OSINT-Automation-Script) | Python script that automates OSINT gathering. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| [**Phishing-Simulation-Awareness-Lab**](https://github.com/codewithtama/Phishing-Simulation-Awareness-Lab) | Phishing simulation lab for security-awareness training. | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) |
-| [**saham**](https://github.com/codewithtama/saham) | Stock market analysis tool. Processes and analyzes Indonesian stock market data to support investment decision-making. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-
-### Coursework — S-1 Sistem Informasi, UNPAM
-
-| Project | What it is | Stack | Demo |
-|---|---|---|---|
-| [**Praktikum-Mobile-Programming-Sistem-Informasi-UNPAM**](https://github.com/codewithtama/Praktikum-Mobile-Programming-Sistem-Informasi-UNPAM) | Mobile Programming lab assignments. | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) | — |
-| [**crud_uas_241011750041**](https://github.com/codewithtama/crud_uas_241011750041) | Laravel CRUD project for the final exam (UAS). | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) | [![Live](https://img.shields.io/badge/Live-Demo-000000?style=flat-square&logo=vercel)](https://crud-uas-241011750041.vercel.app) |
-| [**Analisa-RUP**](https://github.com/codewithtama/Analisa-RUP) | Rational Unified Process (RUP) analysis project. | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) | — |
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
+</p>
 
 ---
 
-## Tech Stack
+<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+
+### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> About Me
+
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30"> I'm a passionate **Full Stack Developer** & Student from Indonesia  
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30"> Studying **Sistem Informasi** at **Universitas Pamulang**  
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30"> Specializing in scalable cloud-native applications  
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30"> Love turning complex problems into elegant solutions  
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30"> Always learning and exploring new technologies  
+
+```typescript
+const tama = {
+    location: "🇮🇩 Tangerang Selatan, Indonesia",
+    role: "Full Stack Developer",
+    education: "🎓 Sistem Informasi @ Universitas Pamulang",
+    status: "S1 Student | Lifelong Learner",
+    
+    techStack: {
+        backend: ["NestJS", "Express.js", "Laravel"],
+        frontend: ["React", "Next.js", "TypeScript"],
+        devops: ["Kubernetes ☸️", "Docker 🐳", "CI/CD"],
+        databases: ["PostgreSQL", "MongoDB", "Redis"],
+    },
+    
+    currentMission: "Creating scalable microservices architecture",
+    lifePhilosophy: "Code is poetry 🎨, bugs are plot twists 🐛"
+};
+```
+
+<br clear="right"/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32"> Tech Stack & Expertise
 
 <div align="center">
 
-**Mobile**
+### ⚙️ Backend Development
+<p>
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+</p>
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+### 🎨 Frontend Development
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
+</p>
 
-**Backend**
+### ☁️ Cloud & DevOps
+<p>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-**Frontend**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
-**Database**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-**Tools & Deployment**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+### 🗄️ Databases
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## Activity
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> GitHub Analytics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=codewithtama&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=bd93f9&icon_color=bd93f9&text_color=f8f8f2&ring_color=6366f1"/>
+  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=codewithtama&layout=compact&langs_count=10&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=bd93f9&text_color=f8f8f2"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=codewithtama&theme=midnight-purple&hide_border=true&background=0d1117&ring=6366f1&fire=bd93f9&currStreakLabel=bd93f9&stroke=6366f1&sideNums=f8f8f2&sideLabels=f8f8f2&dates=f8f8f2" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=codewithtama&theme=discord&no-frame=true&no-bg=true&margin-w=10&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A" />
+</p>
+
+<details>
+<summary><b>📈 Detailed Contribution Graph</b></summary>
+<br>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codewithtama&custom_title=Tama's%20Contribution%20Graph&bg_color=0d1117&color=bd93f9&line=6366f1&point=f8f8f2&area=true&hide_border=true" width="100%">
+</p>
+</details>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="40"> Current Focus
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+
+### 🚀 Building
+      
+- 🏗️ Microservices with **NestJS** & **Kubernetes**
+- ⚡ High-performance APIs with **Express.js**
+- 🎨 Modern web apps with **Next.js 14**
+- 🐳 Containerized applications with **Docker**
+- 🔄 CI/CD pipelines with **GitHub Actions**
+
+<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100">
+
+</td>
+<td valign="top" width="50%">
+
+### 📚 Learning
+      
+- ☸️ Advanced **Kubernetes** orchestration
+- 🎯 System design & scalability patterns
+- 🔥 Event-driven architecture
+- 📊 Observability & monitoring
+- 🛡️ Security best practices
+
+<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="100">
+
+</td>
+  </tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30" /> Skill Levels
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=codewithtama&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codewithtama/codewithtama/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codewithtama/codewithtama/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/codewithtama/codewithtama/output/github-contribution-grid-snake-dark.svg">
-</picture>
+| Technology | Proficiency | Experience |
+|:-----------|:-----------:|:----------:|
+| **NestJS** | ![](https://geps.dev/progress/95) | 3+ years |
+| **React / Next.js** | ![](https://geps.dev/progress/92) | 4+ years |
+| **TypeScript** | ![](https://geps.dev/progress/90) | 3+ years |
+| **Kubernetes** | ![](https://geps.dev/progress/85) | 2+ years |
+| **Docker** | ![](https://geps.dev/progress/90) | 3+ years |
+| **Laravel** | ![](https://geps.dev/progress/88) | 4+ years |
+| **PostgreSQL** | ![](https://geps.dev/progress/87) | 3+ years |
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## Currently
-
-- Building Flutter apps: [unpam_mobile](https://github.com/codewithtama/unpam_mobile) and [hkjobs](https://github.com/codewithtama/hkjobs)
-- Building [**Emperor Dev**](https://github.com/EmperorDev-id) — software house with imperial branding
-- S-1 Sistem Informasi @ Universitas Pamulang (est. grad. 2029)
-- Writing at [dimasalfapratama.blogspot.com](https://dimasalfapratama.blogspot.com)
-
----
-
-## What I'm Learning
-
-- **DevOps** — Docker Compose, CI/CD pipelines with GitHub Actions
-- **AI Integration** — LLM APIs, RAG patterns for civic tech applications
-- **Cloud** — AWS basics, serverless with Lambda
-- **Security** — OWASP Top 10 applied to Laravel & FastAPI projects, plus pentest reporting and OSINT automation
-
----
-
-## Contact
+## <img src="https://user-images.githubusercontent.com/74038190/216120981-b9507c36-0e04-4469-8e27-c99271b45ba5.png" width="30" /> Connect With Me
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-dimasalfapratama%40consultant.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dimasalfapratama@consultant.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dimasalfapratama)
-[![Blog](https://img.shields.io/badge/Blog-Read-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://dimasalfapratama.blogspot.com)
+<a href="mailto:tamavons12@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/alfinasinaja">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://twitter.com/alfinasinaja">
+  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
+</a>
+<a href="https://instagram.com/alfinasinaja">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://dimasalfapratama.cloud">
+  <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
+</a>
+
+<br><br>
+
+### 📧 **Email:** tamavons12@gmail.com
+### 🌐 **Portfolio:** [dimasalfapratama.cloud](https://dimasalfapratama.cloud)
+
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
 
 </div>
 
----
-
-## A Bit More
-
-> *"I build tools that solve real problems I actually ran into — not portfolio pieces made to impress, but things that get used."*
-
-- Most of my work comes from pain points at my day job in operations
-- Passionate about civic tech and government transparency tooling
-- Based in Tangerang Selatan, open to remote collaboration
-- Best ideas come after the third coffee
-
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=codewithtama&style=flat-square&color=2D9CDB" alt="Profile views"/>
+### 💼 Open for Freelance Projects & Collaborations
 
-*Tangerang Selatan, Indonesia*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&random=false&width=600&lines=%E2%9C%A8+Thanks+for+visiting+my+profile!;%F0%9F%9A%80+Let's+build+something+amazing+together!;%F0%9F%92%AC+Feel+free+to+reach+out+anytime!;%E2%98%95+Coffee+%2B+Code+%3D+Magic" alt="Footer" />
+
+<br>
+
+**"First, solve the problem. Then, write the code."** - John Johnson
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
