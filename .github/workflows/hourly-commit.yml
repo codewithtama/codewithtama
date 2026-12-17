@@ -16,6 +16,12 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
+      - name: Random schedule jitter
+        if: github.event_name == 'schedule'
+        run: |
+          DELAY=$((RANDOM % 481))
+          sleep "$DELAY"
+
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
@@ -28,12 +34,34 @@ jobs:
 
       - name: Commit and push
         run: |
-          TIMESTAMP=$(TZ="Asia/Jakarta" date "+%Y-%m-%d %H:%M:%S WIB")
+          MESSAGES=(
+            "docs: update profile notes"
+            "chore: sync activity status"
+            "docs: refresh daily log"
+            "chore: routine profile maintenance"
+            "docs: update workspace summary"
+            "chore: clean up status entry"
+            "docs: minor profile tweaks"
+            "chore: keep profile metadata current"
+            "docs: record latest update"
+            "chore: tidy up activity log"
+            "docs: refine status notes"
+            "chore: sync profile snapshot"
+            "docs: update personal log"
+            "chore: refresh activity record"
+            "docs: revise daily status"
+            "chore: periodic status update"
+            "docs: polish activity notes"
+            "chore: update tracking log"
+            "docs: log latest progress"
+            "chore: maintain profile log"
+          )
+          MSG="${MESSAGES[$((RANDOM % ${#MESSAGES[@]}))]}"
           git config user.name "codewithtama"
           git config user.email "tamavons12@gmail.com"
           git add heartbeat.txt
           if ! git diff --cached --quiet; then
-            git commit -m "chore: hourly activity sync (${TIMESTAMP})"
+            git commit -m "$MSG"
             git pull --rebase origin main
             git push origin main
           fi
