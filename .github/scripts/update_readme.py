@@ -91,7 +91,7 @@ def build_section() -> str:
         f"- **WIT:** {wit}\n\n"
         f"**💡 Kutipan Inspiratif:**\n"
         f'> *"{quote}"* — {author}\n\n'
-        f"🤝 **Jangan lupa follow:** [Instagram @alfinasinaja](https://instagram.com/alfinasinaja) • [GitHub @codewithtama](https://github.com/codewithtama)\n"
+        f"🤝 **Jangan lupa follow:** [Instagram @tams_kaisar](https://instagram.com/tams_kaisar) • [GitHub @codewithtama](https://github.com/codewithtama)\n"
         f"{END_MARKER}"
     )
 
