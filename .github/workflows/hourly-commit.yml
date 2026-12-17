@@ -1,0 +1,39 @@
+name: Hourly Activity Sync
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hourly-commit
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Update heartbeat
+        run: |
+          TIMESTAMP=$(TZ="Asia/Jakarta" date "+%Y-%m-%d %H:%M:%S WIB")
+          echo "Last synced: ${TIMESTAMP}" > heartbeat.txt
+
+      - name: Commit and push
+        run: |
+          TIMESTAMP=$(TZ="Asia/Jakarta" date "+%Y-%m-%d %H:%M:%S WIB")
+          git config user.name "codewithtama"
+          git config user.email "tamavons12@gmail.com"
+          git add heartbeat.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: hourly activity sync (${TIMESTAMP})"
+            git pull --rebase origin main
+            git push origin main
+          fi
