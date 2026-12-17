@@ -95,8 +95,8 @@ jobs:
             "chore(platform): update distributed profile heartbeat"
           )
           MSG="${MESSAGES[$((RANDOM % ${#MESSAGES[@]}))]}"
-          git config user.name "codewithtama"
-          git config user.email "tamavons12@gmail.com"
+          git config user.name "Dimas Alfa Pratama"
+          git config user.email "185869970+codewithtama@users.noreply.github.com"
           git add README.md
           if ! git diff --cached --quiet; then
             git commit -m "$MSG"
