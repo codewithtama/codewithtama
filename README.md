@@ -223,6 +223,7 @@ const tama = {
 
 **💡 Kutipan Inspiratif:**
 > *"In theory, theory and practice are the same. In practice, they’re not."* — Yogi Berra
+🤝 **Jangan lupa follow:** [Instagram @alfinasinaja](https://instagram.com/alfinasinaja) • [GitHub @codewithtama](https://github.com/codewithtama)
 <!-- AUTO-UPDATE:END -->
 
 <br>

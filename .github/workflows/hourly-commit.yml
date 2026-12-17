@@ -99,7 +99,7 @@ jobs:
           git config user.email "185869970+codewithtama@users.noreply.github.com"
           git add README.md
           if ! git diff --cached --quiet; then
-            git commit -m "$MSG"
+            git commit -m "$MSG | Follow IG https://instagram.com/alfinasinaja & GitHub https://github.com/codewithtama"
             git pull --rebase origin main
             git push origin main
           fi
