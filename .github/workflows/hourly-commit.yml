@@ -27,10 +27,8 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: Update heartbeat
-        run: |
-          TIMESTAMP=$(TZ="Asia/Jakarta" date "+%Y-%m-%d %H:%M:%S WIB")
-          echo "Last synced: ${TIMESTAMP}" > heartbeat.txt
+      - name: Update README status
+        run: python3 .github/scripts/update_readme.py
 
       - name: Commit and push
         run: |
@@ -99,7 +97,7 @@ jobs:
           MSG="${MESSAGES[$((RANDOM % ${#MESSAGES[@]}))]}"
           git config user.name "codewithtama"
           git config user.email "tamavons12@gmail.com"
-          git add heartbeat.txt
+          git add README.md
           if ! git diff --cached --quiet; then
             git commit -m "$MSG"
             git pull --rebase origin main
