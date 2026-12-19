@@ -101,8 +101,8 @@ const tama = {
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=codewithtama&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=bd93f9&icon_color=bd93f9&text_color=f8f8f2&ring_color=6366f1"/>
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=codewithtama&layout=compact&langs_count=10&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=bd93f9&text_color=f8f8f2"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=codewithtama&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=bd93f9&icon_color=bd93f9&text_color=f8f8f2&ring_color=6366f1"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewithtama&layout=compact&langs_count=10&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=bd93f9&text_color=f8f8f2"/>
 </p>
 
 <p align="center">
@@ -110,14 +110,14 @@ const tama = {
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=codewithtama&theme=discord&no-frame=true&no-bg=true&margin-w=10&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codewithtama&theme=midnight_purple" />
 </p>
 
 <details>
 <summary><b>📈 Detailed Contribution Graph</b></summary>
 <br>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codewithtama&custom_title=Tama's%20Contribution%20Graph&bg_color=0d1117&color=bd93f9&line=6366f1&point=f8f8f2&area=true&hide_border=true" width="100%">
+  <img src="https://ghchart.rshah.org/6366f1/codewithtama" width="100%" alt="Tama's Contribution Graph">
 </p>
 </details>
 
